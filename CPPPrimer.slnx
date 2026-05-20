@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CPPPrimer.vcxproj" Id="dc39d95c-514c-4f8f-bc1c-a2dc75b151ef" />
+</Solution>
